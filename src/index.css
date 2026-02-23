@@ -1,0 +1,137 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap");
+
+:root {
+  --bg-primary: #fdfbf7;
+  --bg-secondary: #f5f1e9;
+  --text-primary: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --brand-green: #1e5c34;
+  --brand-gold: #ac894d;
+  --accent: var(--brand-green);
+  --accent-hover: #164a2a;
+  --accent-gold: var(--brand-gold);
+  --border-color: rgba(30, 92, 52, 0.2);
+  --max-width: 1200px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.subtitle {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  color: var(--brand-gold);
+  margin-bottom: 1rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+section {
+  padding: 100px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  font-size: 0.875rem;
+  border-radius: 2px;
+  transition: var(--transition);
+}
+
+.bg-brand-green {
+  background-color: var(--brand-green);
+  color: white;
+}
+
+.text-brand-gold {
+  color: var(--brand-gold);
+}
+
+.btn-primary {
+  background-color: var(--brand-green);
+  color: white;
+  border: 1px solid var(--brand-green);
+}
+
+.btn-primary:hover {
+  background-color: #164a2a;
+  border-color: #164a2a;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--brand-green);
+  color: var(--brand-green);
+}
+
+.btn-outline:hover {
+  background-color: var(--brand-green);
+  color: white;
+}
+
+/* Glassmorphism utility with green tint */
+.glass {
+  background: rgba(253, 251, 247, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(30, 92, 52, 0.1);
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .container {
+    padding: 0 1.5rem;
+  }
+}
